@@ -1,0 +1,19 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
